@@ -1,1 +1,1 @@
-_created with love for the community by [xeptix](https://www.roblox.com/users/39619052/profile)_
+_created with love for the community by [xeptix](https://www.roblox.com/users/39619052/profile)_ [@xeptix_)(https://twitter.com/Xeptix_)
