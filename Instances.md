@@ -217,3 +217,17 @@ Example:
     workspace.PartB:LockProperty("Name", 3)
     print(workspace.PartB:CanModifyProperty("Name")) --> false
     workspace.PartB.Name = "Part" --> errors
+
+***
+
+## game
+The `game` instance is the `DataModel` roblox instance. All instances that are parented are a descendant of `game`, including services. If you have any experience with roblox lua, then there's no need for me to explain any further ;)
+### method GetService
+##### `<Instance> game:GetService(<string>)`
+Returns a [Framework Service](https://github.com/Xeptix/framework/wiki/services) with the name `<string>`, or a [Roblox Service](http://wiki.roblox.com/index.php?title=Services). Throws an error if the service does not exist. Use [game:FindService(<string>)](#method-findservice) to check if a service exists.
+
+Example:
+
+    print(game:GetService("BadgeService")) --> BadgeService
+    print(game:GetService("Lighting")) --> Lighting
+    print(game:GetService("FrameworkService")) --> FrameworkService
