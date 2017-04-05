@@ -9,7 +9,7 @@ You can get the framework in your place(s) by installing the [Xeptix Framework P
 ## How it works
 The framework takes control over the global variables in all scripts. Variables such as "game", "workspace", etc are taken and converted into a "XeptixObject" - these objects are controlled efficiently by the framework to enable fully customizing them. XeptixObjects are shared cross-script once created, and only exists in memory while the roblox object is parented.
 
-Along the way I ran into an issue - things like print and typeof were outputting "table", so I modified global functions to successfully convert instances to roblox instances, and then back to a XeptixObject when possible. This allows you to pass XeptixObjects into roblox api, and be read as a normal roblox instance. This means that the framework does not interfere with your current scripts in your game.
+Along the way I ran into an issue - things like print and typeof were outputting "table", so I modified global functions to successfully convert instances to roblox instances, and then back to a XeptixObject when required. This allows you to pass XeptixObjects into roblox api, and be read as a normal roblox instance. This means that the framework does not interfere with your current scripts in your game.
 
 Once you install the framework using the [plugin](https://www.roblox.com/library/233810446/framework), it automatically adds a line to the top of all Scripts, LocalScripts, and ModuleScripts in order to enable the framework's functionality. This line can not be removed until you uninstall the framework. During removal the plugin will automatically remove this line of code.
 
