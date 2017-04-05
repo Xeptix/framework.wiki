@@ -49,6 +49,7 @@ Example:
     
     table.recursive(example, function(t, i, v)
         print(t, i, v)
+    end)
     
 Output:
 
