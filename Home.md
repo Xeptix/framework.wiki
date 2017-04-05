@@ -1,7 +1,10 @@
 Xeptix Framework is a lightweight extension to the normal roblox API, allowing you to customize every aspect of instances with cross-script replication of customization. The framework provides many services for various cool features, and adds useful extensions to current roblox services.
 
 You can manage your game online from [the official framework website](https://framework.xeptix.com) if you've already connected your game to our webservers.
-Otherwise, you can connect your game to our webservers by clicking "Connect" in the plugin.
+Otherwise, you can connect your game to our webservers by clicking "Connect" in the [plugin](https://www.roblox.com/library/233810446/framework).
+
+## Get it
+You can get the framework in your place(s) by installing the [Xeptix Framework Plugin](https://www.roblox.com/library/233810446/framework) to ROBLOX Studio.
 
 ## How it works
 The framework takes control over the global variables in all scripts. Variables such as "game", "workspace", etc are taken and converted into a "XeptixObject" - these objects are controlled efficiently by the framework to enable fully customizing them. XeptixObjects are shared cross-script once created, and only exists in memory while the roblox object is parented.
