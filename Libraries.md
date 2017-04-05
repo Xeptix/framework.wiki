@@ -1,5 +1,5 @@
 # Libraries
-Libraries are global variables such as `math`, `table`, etc that lua provides for you to allow you to manipulate a certain value type. The framework adds many additions to these, providing many useful functions at your disposal.
+Libraries are global variables such as `math`, `table`, etc that lua provides for you to allow you to manipulate a certain value type. The framework adds many new feature to these.
 
 _\* optional argument_
 
