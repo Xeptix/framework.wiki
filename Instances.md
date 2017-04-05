@@ -231,3 +231,25 @@ Example:
     print(game:GetService("BadgeService")) --> BadgeService
     print(game:GetService("Lighting")) --> Lighting
     print(game:GetService("FrameworkService")) --> FrameworkService
+
+### method FindService
+##### `<boolean> game:FindService(<string>)`
+Returns `true` if a [Framework Service](https://github.com/Xeptix/framework/wiki/services) with the name `<string>`, or a [Roblox Service](http://wiki.roblox.com/index.php?title=Services) with the name `<string>` exists. Otherwise it returns `false`. Use [game:GetService(<string>)](#method-getservice) to get an existent service.
+
+Example:
+
+    print(game:FindService("BadgeService")) --> true
+    print(game:FindService("hello")) --> false
+    print(game:FindService("FrameworkService")) --> true
+
+### method GetFrameworkModule
+##### `<Instance> game:GetFrameworkModule()`
+Returns the `XeptixFramework` ModuleScript.
+
+**This is an internal function and may change without notice. Be careful when using internal items!**
+
+### property Info
+##### `<string> game.Info`
+Not documented. 
+
+**This is an internal property and may change without notice. Be careful when using internal items!**
