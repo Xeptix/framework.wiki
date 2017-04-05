@@ -26,6 +26,7 @@ Example:
 ### table.format
 ##### `<string> table.format(<table>, <string>, <*string[2]>)`
 Formats `<table>` into a string, with a custom format (`<string>`), optionally separated by `<*string[2]>`
+
 When formatting with `<string>`, `%i` is replaced with the index, and `%v` is replaced with the value.
 
 Example:
