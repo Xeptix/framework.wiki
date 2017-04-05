@@ -25,8 +25,8 @@ Example:
     print(game.Workspace.BasePlate:IsA("XeptixObject") --> true
     print(game.Workspace.BasePlate:IsA("Dolphin")) --> false
 
-### method FindFirstChildOfClass
-##### `<mixed> FindFirstChildOfClass(<string>, <*boolean>)`
+### method root:FindFirstChildOfClass
+##### `<mixed> root:FindFirstChildOfClass(<string>, <*boolean>)`
 Returns the first child that [IsA](#method-isa) `<string>`. If `<*boolean>` is true, `root` is recursively searched for a child with the [ClassName](http://wiki.roblox.com/index.php?title=ClassName) `<string>`. This is a [roblox api member](http://wiki.roblox.com/index.php?title=FindFirstChildOfClass) that was modified to both support custom framework instances, and allow recursive searches which roblox api does not provide.
 
 Returns `nil` if a child is not found.
@@ -36,8 +36,8 @@ Example:
     print(workspace:FindFirstChildOfClass("PartInsideOfAModel")) --> nil
     print(workspace:FindFirstChildOfClass("PartInsideOfAModel", true)) --> PartInsideOfAModel
 
-### method FindFirstChildWithProperty
-##### `<mixed> FindFirstChildWithProperty(<string>, <*mixed>, <*boolean>)`
+### method root:FindFirstChildWithProperty
+##### `<mixed> root:FindFirstChildWithProperty(<string>, <*mixed>, <*boolean>)`
 Returns the first child that has the property `<string`>. If `<*mixed>` is not `nil`, then the property `<string>` must be equal to `<*mixed>`. If `<*boolean>` is true, `root` is recursively searched for a child with the property `<string>`
 
 Returns `nil` if a child is not found.
@@ -49,8 +49,8 @@ Example:
     print(workspace:FindFirstChildWithProperty("Value", 69)) --> SomeNumberValue
     print(workspace:FindFirstChildWithProperty("Value", workspace.BasePlate)) --> SomeObjectValue
 
-### method WaitForChildOfClass
-##### `<mixed> WaitForChildOfClass(<string>, <*number>)`
+### method root:WaitForChildOfClass
+##### `<mixed> root:WaitForChildOfClass(<string>, <*number>)`
 Waits for and returns the first child that [IsA](#method-isa) `<string>`. If `<*number>` is not `nil`, the function will return `nil` after `<*number>` seconds have passed without finding a child.
 
 Only returns `nil` on timeout.
@@ -60,8 +60,8 @@ Example:
     print(workspace:WaitForChildOfClass("NonExistantPart", 5)) --> (after 5 seconds) nil
     print(workspace:WaitForChildOfClass("Camera")) --> Camera
 
-### method Recursive
-##### `<void> Recursive(<function>)`
+### method root:Recursive
+##### `<void> root:Recursive(<function>)`
 Recursively loops through `root` and all descendants, calling `<function>` on each descendant.
 
 Example:
@@ -79,8 +79,8 @@ Output:
     PartInsideModel
     Fire
 
-### method HasProperty
-##### `<boolean> HasProperty(<string>)`
+### method root:HasProperty
+##### `<boolean> root:HasProperty(<string>)`
 Returns `true` if `root` has a property named `<string>`, otherwise it returns `<false>`. This allows you to safely check if a property is existent without error.
 
 Returns `false` for Events and Methods.
@@ -89,8 +89,8 @@ Example:
 
     print(game:HasProperty("CreatorId")) --> true
 
-### method HasMethod
-##### `<boolean> HasMethod(<string>)`
+### method root:HasMethod
+##### `<boolean> root:HasMethod(<string>)`
 Returns `true` if `root` has a method named `<string>`, otherwise it returns `<false>`. This allows you to safely check if a method is existent without error.
 
 Returns `false` for Events and Properties.
@@ -99,8 +99,8 @@ Example:
 
     print(game:HasMethod("FakeMethod")) --> false
 
-### method HasEvent
-##### `<boolean> HasEvent(<string>)`
+### method root:HasEvent
+##### `<boolean> root:HasEvent(<string>)`
 Returns `true` if `root` has an event named `<string>`, otherwise it returns `<false>`. This allows you to safely check if an event is existent without error.
 
 Returns `false` for Methods and Properties.
@@ -109,8 +109,8 @@ Example:
 
     print(game:HasEvent("ChildAdded")) --> true
 
-### method SetProperty
-##### `<void> SetProperty(<string>, <mixed>)`
+### method root:SetProperty
+##### `<void> root:SetProperty(<string>, <mixed>)`
 Sets property `<string>` of `root` to `<mixed>`. `<mixed>` can be anything.
 
 You can not create properties by performing `root.NewProperty = 1337` - you **must** use this method. You must only perform this method one time - once a property is created, even if set to nil, it does not need to be recreated.
@@ -125,8 +125,8 @@ Example:
     workspace.Part.BulletOwner = Player2
     print(workspace.Part.BulletOwner.Name) --> Player2
 
-### method SetMethod
-##### `<void> SetMethod(<string>, <function>)`
+### method root:SetMethod
+##### `<void> root:SetMethod(<string>, <function>)`
 Sets method`<string>` of `root` to `<function>`. The arguments of `<function>` are the arguments supplied when calling the custom method.
 
 You can not create custom methods by performing `root.NewMethod = function() end` - you **must** use this method.
@@ -144,8 +144,8 @@ Example:
     workspace.Part:FadeTransparency(1)
     print(workspace.Part:HasMethod("FadeTransparency")) --> true
 
-### method SetMethod
-##### `<event> SetMethod(<string>)`
+### method root:SetMethod
+##### `<event> root:SetMethod(<string>)`
 Creates and returns an `<event>` named `<string>` inside of `root`.
 
 You can not create custom events by performing `root.NewEvent = blah` - you **must** use this method.
@@ -170,8 +170,8 @@ Example:
     workspace.Part.test:fire("hey","again") --> hey again (1x)
     print(workspace.Part:HasEvent("test")) --> true
 
-### method LockProperty
-##### `<void> LockProperty(<string>, <number>)`
+### method root:LockProperty
+##### `<void> root:LockProperty(<string>, <number>)`
 Locks all properties, events, and methods with the index `<string>`. LockMode (`<number>`) must be a number from 1 to 3.
 
 The current LockModes are...
@@ -193,8 +193,8 @@ Example:
     local p2 = workspace.Part -- does not error
     print(p2.Name) --> errors
 
-### method CanReadProperty
-##### `<boolean> CanReadProperty(<string>)`
+### method root:CanReadProperty
+##### `<boolean> root:CanReadProperty(<string>)`
 Returns `true` if the property, event, or method `<string>` of root can be read without throwing an error, otherwise it returns `<false>`. This allows you to safely check if a [property is locked](#method-lockproperty) without error.
 
 Example:
@@ -205,8 +205,8 @@ Example:
     print(workspace.Part:CanReadProperty("Name")) --> false
     print(workspace.Part.Name) --> errors
 
-### method CanModifyProperty
-##### `<boolean> CanModifyProperty(<string>)`
+### method root:CanModifyProperty
+##### `<boolean> root:CanModifyProperty(<string>)`
 Returns `true` if the property, event, or method `<string>` of root can be modified without throwing an error, otherwise it returns `<false>`. This allows you to safely check if a [property is locked](#method-lockproperty) without error.
 
 Example:
