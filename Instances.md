@@ -4,7 +4,7 @@ The framework takes control over all instances in your scripts enabling you to f
 _\* optional argument_
 
 ## root
-The `root` instance is the base roblox instance. All instances are derived from this instance, thus, they have all of the api members below.
+The `root` instance is the base roblox instance. The instance `Instance` derives from `root`, and all instances in roblox derive from `Instance`. This means that all instances are derived from `root`, thus, they have all of the api members below.
 ### operation \#
 ##### `<number> #root`
 Returns the number of children `root` has. This is the exact same as doing `#root:GetChildren()`. GetChildren is a [roblox api member](http://wiki.roblox.com/index.php?title=GetChildren). All instances have this functionality.
