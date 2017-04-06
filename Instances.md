@@ -181,7 +181,7 @@ The current LockModes are...
 * 4 - Prevent Server-Side Usage
 * 5 - Prevent Client-Side Usage
 
-You must call LocKMode 4 from the server - likewise, LockMode 5 can only be called from clients.
+You must call LockMode 4 from the server - likewise, LockMode 5 can only be called from clients.
 
 You **can not** unlock once locked. You can only call each of the three LockModes once per instance. Locking the same LockMode on an instance twice will throw an error.
 
