@@ -172,12 +172,16 @@ Example:
 
 ### method root:LockProperty
 ##### `<void> root:LockProperty(<string>, <number>)`
-Locks all properties, events, and methods with the index `<string>`. LockMode (`<number>`) must be a number from 1 to 3.
+Locks all properties, events, and methods with the index `<string>`. LockMode (`<number>`) must be a number from 1 to 5.
 
 The current LockModes are...
 * 1 - Prevent Reading
 * 2 - Prevent Writing
 * 3 - Prevent Reading & Writing
+* 4 - Prevent Server-Side Usage
+* 5 - Prevent Client-Side Usage
+
+You must call LocKMode 4 from the server - likewise, LockMode 5 can only be called from clients.
 
 You **can not** unlock once locked. You can only call each of the three LockModes once per instance. Locking the same LockMode on an instance twice will throw an error.
 
