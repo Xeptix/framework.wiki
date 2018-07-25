@@ -1,5 +1,12 @@
 ## Important Notice (7/25/18)
-This information is greatly out of date, and 99% of the features are not yet documented. Due to the fact that it is not public yet and is being tested by a closed group of people, I've not completed it yet. However, expect it to be finished by August 1st, 2018. Thank you!
+This information is greatly out of date, and 99% of the features are not yet documented. Due to the fact that it is not public yet and is being tested by a closed group of people, I've not completed it yet. However, expect it to be finished by August 1st, 2018.
+
+There's also a chance I will create my own wiki software and shift this to the framework website. I will update this in the event that happens with a link to the new wiki.
+
+Thank you!
+~Xeptix
+
+## Xeptix Framework Wiki
 
 Xeptix Framework is a lightweight extension to the normal roblox API, allowing you to customize every aspect of instances with cross-script replication of customization. The framework provides many services for various cool features, and adds useful extensions to current roblox services.
 
