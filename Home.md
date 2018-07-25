@@ -1,3 +1,6 @@
+## Important Notice (7/25/18)
+This information is greatly out of date, and 99% of the features are not yet documented. Due to the fact that it is not public yet and is being tested by a closed group of people, I've not completed it yet. However, expect it to be finished by August 1st, 2018. Thank you!
+
 Xeptix Framework is a lightweight extension to the normal roblox API, allowing you to customize every aspect of instances with cross-script replication of customization. The framework provides many services for various cool features, and adds useful extensions to current roblox services.
 
 You can manage your game online from [the official framework website](https://framework.xeptix.com) if you've already connected your game to our webservers.
